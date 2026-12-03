@@ -9,7 +9,7 @@
   <div class="col-md-12">
     <h2>Wie erfolgt der Publikationsprozess?</h2>
 
-    <p>Die Publikation eines Dokuments auf SlavDok erfolgt nach erfolgreichem <a href="https://slavdok.slavistik-portal.de/servlets/MCRLoginServlet?action=login&amp;url=..%2Fcontent%2Fdashboard.xml&amp;realm=local">Login</a> in drei Schritten und mittels Online-Eingabemaske:</p>
+    <p>Die Publikation eines Dokuments auf SlavDok erfolgt nach erfolgreichem <a href="https://slavdok.slavistik-portal.de/servlets/MCRLoginServlet?action=login&amp;url=%2Fcontent%2Fdashboard.xml&amp;realm=local">Login</a> in drei Schritten und mittels Online-Eingabemaske:</p>
 
     <ol>
       <li><strong>Publikationstyp auswählen, bibliographische Angaben erfassen und Lizenz auswählen</strong><br />
